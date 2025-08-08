@@ -21,16 +21,16 @@ Desarrollar un sistema de análisis que permita:
 ## 📁 Estructura del Proyecto
 
 ```
-├── 📂 code/                           # Código principal del proyecto
+├── 📂 code/                          # Código principal del proyecto
 │   ├── 📄 DCD-G30-M1.ipynb           # Notebook principal con análisis completo
-│   ├── 📂 modules/                    # Módulos Python reutilizables
-│   ├───├── 📂 plots/                    # Módulos Python visualización
-│   ├───├───├── interactive.py        # Funciones de procesamiento de datos
-│   │   ├── preprocessing.py        # Funciones de visualización
-│   │   ├── categorization.py          # Funciones de para la categorización de variables
-│   │   └── utils.py             # Funciones de utilería
+│   ├── 📂 modules/                   # Módulos Python reutilizables
+│   ├───├── 📂 plots/                 # Módulos Python visualización
+│   ├───├───├── interactive.py        # Funciones de visualización 
+│   │   ├── preprocessing.py          # Funciones de procesamiento de datos
+│   │   ├── categorization.py         # Funciones de para la categorización de variables
+│   │   └── utils.py                  # Funciones de utilería
 │   └── 📄 restaurants_eda.csv        # Dataset procesado para EDA
-├── 📂 data/                           # Datasets originales
+├── 📂 data/                          # Datasets originales
 │   ├── 📄 cuisine.csv                # Datos de cocinas
 │   ├── 📄 hours.csv                  # Horarios de operación
 │   ├── 📄 parking.csv                # Información de estacionamiento
@@ -40,8 +40,8 @@ Desarrollar un sistema de análisis que permita:
 │   ├── 📄 usercuisine.csv            # Preferencias de cocina por usuario
 │   ├── 📄 userpayment.csv            # Métodos de pago por usuario
 │   └── 📄 users.csv                  # Datos de usuarios
-├── 🖼️ codePCA.png                     # Visualización de resultados PCA
-└── 📄 README.md                       # Este archivo
+├── 🖼️ codePCA.png                    # Visualización de resultados PCA
+└── 📄 README.md                      # Este archivo
 ```
 
 ---
