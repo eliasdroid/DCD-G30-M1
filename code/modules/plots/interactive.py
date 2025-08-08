@@ -697,7 +697,8 @@ def interactive_pca_projection(X_pca, target, y, title='PCA Projection (2D)', ta
     )
 
     if save_path:
-        fig.write_html(save_path)
+        fig.write_image(save_path)
+        #fig.write_html(save_path)
         print(f"Plot saved to: {save_path}")
 
     if show:
